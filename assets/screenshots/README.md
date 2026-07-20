@@ -32,7 +32,7 @@ Educational simulation only. Not investment advice. No real trading performance 
 
 4. Session 1 market-making demo output
    - Repo: `mm-simulator`.
-   - Run: `python examples/market_making_demo.py`.
+   - Run from `mm-simulator`: `python scripts/run_demo.py`.
    - Capture: clean terminal output from the deterministic simulated demo.
    - Hide: private terminal path, remotes, credentials, unrelated command history.
    - Save as: `assets/screenshots/mm-simulator-demo-output.png`.
@@ -41,7 +41,7 @@ Educational simulation only. Not investment advice. No real trading performance 
 
 5. Session 2 payoff/Greeks demo output
    - Repo: `greeks-payoffs`.
-   - Run: `python examples/options_payoff_demo.py`.
+   - Run from `greeks-payoffs`: `python scripts/run_demo.py`.
    - Capture: strike, revealed card, Greeks, and settlement output.
    - Hide: private terminal path and unrelated command history.
    - Save as: `assets/screenshots/greeks-payoffs-demo-output.png`.
@@ -50,7 +50,7 @@ Educational simulation only. Not investment advice. No real trading performance 
 
 6. Session 3 variance/dispersion demo output
    - Repo: `variance-dispersion`.
-   - Run: `python examples/variance_dispersion_demo.py`.
+   - Run from `variance-dispersion`: `python scripts/run_demo.py`.
    - Capture: revealed cards, player estimates, and summary output.
    - Hide: private terminal path and unrelated command history.
    - Save as: `assets/screenshots/variance-dispersion-demo-output.png`.
