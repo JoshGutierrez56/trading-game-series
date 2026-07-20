@@ -56,6 +56,14 @@ Additional simulated screenshots are documented in [`assets/screenshots/README.m
 - [`docs/repo-map.md`](docs/repo-map.md)
 - [`docs/demo-plan.md`](docs/demo-plan.md)
 
+## Real-data upgrade assessment
+
+**Status: real data does not belong in this landing repository.**
+
+This project is the classroom curriculum and navigation layer. Keep its demonstrations credential-free and deterministic. Any WRDS, licensed-news, or options research should live in the underlying source repositories with their own provider gates, tests, evidence boundaries, and result artifacts.
+
+An instructor may later use delayed, anonymized, or aggregate market snapshots as teaching prompts, subject to provider terms. Those snapshots must not be presented as executable trading results, and restricted provider data must not be committed here.
+
 ## Current boundary
 
 Sessions 1–3 have working deterministic Python demonstrations. Sessions 4–5 are documented classroom designs and do not yet have standalone simulation engines. Screenshots, scores, returns, and risk statistics are illustrative and must not be presented as trading performance.
