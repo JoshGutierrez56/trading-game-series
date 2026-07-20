@@ -32,7 +32,7 @@ Repo: `mm-simulator`
 Command:
 
 ```powershell
-python examples/market_making_demo.py
+python scripts/run_demo.py
 ```
 
 Capture:
@@ -52,7 +52,7 @@ Note: this demo may print simulated return and drawdown. Keep the caption clear 
 Optional local validation:
 
 ```powershell
-python -m pytest tests/test_smoke.py -q
+python -m pytest tests/test_simulator.py -q
 ```
 
 ### Session 2: Greeks and Options Payoffs
@@ -62,7 +62,7 @@ Repo: `greeks-payoffs`
 Command:
 
 ```powershell
-python examples/options_payoff_demo.py
+python scripts/run_demo.py
 ```
 
 Capture:
@@ -78,7 +78,7 @@ Suggested screenshot:
 Optional local validation:
 
 ```powershell
-python -m pytest tests/test_smoke.py -q
+python -m pytest tests/test_options.py -q
 ```
 
 ### Session 3: Variance and Dispersion Trading
@@ -88,7 +88,7 @@ Repo: `variance-dispersion`
 Command:
 
 ```powershell
-python examples/variance_dispersion_demo.py
+python scripts/run_demo.py
 ```
 
 Capture:
@@ -104,7 +104,7 @@ Suggested screenshot:
 Optional local validation:
 
 ```powershell
-python -m pytest tests/test_smoke.py -q
+python -m pytest tests/test_variance_game.py -q
 ```
 
 ## Visual Asset Capture Plan
