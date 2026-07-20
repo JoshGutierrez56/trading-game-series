@@ -64,6 +64,8 @@ This project is the classroom curriculum and navigation layer. Keep its demonstr
 
 An instructor may later use delayed, anonymized, or aggregate market snapshots as teaching prompts, subject to provider terms. Those snapshots must not be presented as executable trading results, and restricted provider data must not be committed here.
 
+The underlying `greeks-payoffs` repository now has a separate ORATS snapshot validator, while `mm-simulator` has a metadata-only WRDS TAQ entitlement gate. This landing page deliberately does not duplicate credentials, provider clients, or restricted data.
+
 ## Current boundary
 
 Sessions 1–3 have working deterministic Python demonstrations. Sessions 4–5 are documented classroom designs and do not yet have standalone simulation engines. Screenshots, scores, returns, and risk statistics are illustrative and must not be presented as trading performance.
